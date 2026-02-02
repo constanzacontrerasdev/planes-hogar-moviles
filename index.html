@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo - Ofertas Imperdibles</title>
+    <style>
+        :root {
+            --azul-mundo: #0056b3;
+            --naranja-promo: #ff6600;
+            --verde-ws: #25d366;
+            --sombra: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; padding: 0; background-color: #f8f9fa; color: #333;
+        }
+
+        /* Título Flotante Estilizado */
+        header { 
+            background: linear-gradient(135deg, #0056b3 0%, #003d7a 100%);
+            color: white; 
+            padding: 60px 20px; 
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .header-box {
+            background: white;
+            color: var(--azul-mundo);
+            display: inline-block;
+            padding: 25px 50px;
+            border-radius: 20px;
+            box-shadow: var(--sombra);
+            animation: float 3.5s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .container { width: 90%; max-width: 1200px; margin: auto; padding-bottom: 60px; }
+        
+        h2.section-title { 
+            text-align: center; color: var(--azul-mundo); margin-top: 50px; 
+            font-size: 2rem; text-transform: uppercase;
+        }
+
+        .grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 30px; 
+            margin-top: 30px;
+        }
+
+        /* Cards Llamativas */
+        .card { 
+            background: white; border-radius: 25px; padding: 30px; 
+            text-align: center; box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border-top: 8px solid var(--azul-mundo);
+            display: flex; flex-direction: column; justify-content: space-between;
+            position: relative; overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        .card.movil { border-top-color: var(--naranja-promo); }
+
+        .price { font-size: 2.5rem; color: var(--naranja-promo); font-weight: 800; margin: 15px 0; }
+        
+        .badge {
+            background: var(--naranja-promo); color: white;
+            padding: 6px 15px; border-radius: 50px; font-weight: bold; font-size: 0.85rem;
+            position: absolute; top: 15px; right: 15px;
+        }
+
+        /* Botones Animados */
+        .btn-ws { 
+            display: block; background: var(--verde-ws); color: white; 
+            padding: 18px; text-decoration: none; border-radius: 50px; 
+            font-weight: bold; margin-top: 25px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+            font-size: 1.1rem;
+        }
+
+        .btn-ws:hover {
+            transform: scale(1.08) translateY(-3px);
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.5);
+            background: #1eb954;
+        }
+
+        hr { border: 0; border-top: 1px solid #eee; margin: 20px 0; }
+
+        .footer { text-align: center; padding: 50px; background: #333; color: white; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-box">
+        <h1 style="margin:0; font-size: 2.5rem;">¡MUNDO PACÍFICO!</h1>
+        <p style="margin:10px 0 0 0; font-weight: 600; color: #666;">Conectividad que vuela a precios que amas</p>
+    </div>
+</header>
+
+<div class="container">
+    
+    <h2 class="section-title">🏠 Planes Hogar Fibra</h2>
+    <div class="grid">
+        <div class="card">
+            <div>
+                <h3>800 Megas Simétrica</h3>
+                <p>Internet de Ultra Velocidad</p>
+                <p class="price">$12.990</p>
+                <p><b>Por 6 meses</b></p>
+                <hr>
+                <p><small>Mes 7 al 24: $14.990</small></p>
+                <p><small>Desde mes 25: Precio normal</small></p>
+            </div>
+            <a href="https://wa.me/56987222676?text=Hola!%20Me%20interesa%20la%20Fibra%20de%20800MB" class="btn-ws">¡CONTRATA AHORA!</a>
+        </div>
+
+        <div class="card">
+            <div>
+                <h3>800 Megas + Mundo Go</h3>
+                <p>Internet + TV Smart HD</p>
+                <p class="price">$23.990</p>
+                <p><b>¡Alta velocidad para tu hogar!</b></p>
+                <hr>
+                <p><small>Ideal para toda la familia</small></p>
+            </div>
+            <a href="https://wa.me/56987222676?text=Hola!%20Quiero%20el%20pack%20Internet%20+%20TV%20Smart" class="btn-ws">¡CONTRATA AHORA!</a>
+        </div>
+    </div>
+
+    <h2 class="section-title">📲 Planes Móviles Pro</h2>
+    <div class="grid">
+        <div class="card movil">
+            <span class="badge">39% DCTO</span>
+            <div>
+                <h3>50 Gigas</h3>
+                <p>1000 Minutos + Redes Libres</p>
+                <p class="price">$5.490</p>
+                <p><b>Por 12 meses</b></p>
+                <hr>
+                <p><small>Desde mes 13: $8.990</small></p>
+            </div>
+            <a href="https://wa.me/56987222676?text=Hola!%20Quiero%20el%20plan%20movil%20de%2050GB" class="btn-ws">¡LO QUIERO!</a>
+        </div>
+
+        <div class="card movil">
+            <span class="badge">43% DCTO</span>
+            <div>
+                <h3>150 Gigas</h3>
+                <p>Minutos Libres + Redes Libres</p>
+                <p class="price">$5.990</p>
+                <p><b>Por 12 meses</b></p>
+                <hr>
+                <p><small>Desde mes 13: $10.490</small></p>
+            </div>
+            <a href="https://wa.me/56987222676?text=Hola!%20Quiero%20el%20plan%20movil%20de%20150GB" class="btn-ws">¡LO QUIERO!</a>
+        </div>
+
+        <div class="card movil">
+            <span class="badge">41% DCTO</span>
+            <div>
+                <h3>300 Gigas</h3>
+                <p>Minutos Libres + Redes Libres</p>
+                <p class="price">$7.990</p>
+                <p><b>Por 12 meses</b></p>
+                <hr>
+                <p><small>Desde mes 13: $13.490</small></p>
+            </div>
+            <a href="https://wa.me/56987222676?text=Hola!%20Quiero%20el%20plan%20movil%20de%20300GB" class="btn-ws">¡LO QUIERO!</a>
+        </div>
+    </div>
+
+</div>
+
+<div class="footer">
+    <p><b>Atención inmediata vía WhatsApp</b><br>
+    Asesoría personalizada para tu hogar y móvil.</p>
+</div>
+
+</body>
+</html>
